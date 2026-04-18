@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LUXE AUTO - Premium Car Showroom</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+
+        .slide {
+            position: absolute;
+            inset: 0;
+            opacity: 0;
+            transition: opacity 1s ease;
+            background-size: cover;
+            background-position: center;
+        }
+        .slide.active {
+            opacity: 1;
+        }
+        .slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo"><h1>LUXE <span>AUTO</span></h1></div>
+            <ul class="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="cars.html">Our Cars</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="offers.html">Offers</a></li>
+                <li><a href="services.html">Services</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="hamburger"><span></span><span></span><span></span></div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="slider">
+
+            <div class="slide active">
+                <img src="mercedes-s.png" alt="Luxury Mercedes-Benz S-Class in showroom">
+                <div class="slide-content">
+                    <h2>Experience Luxury</h2>
+                    <p>Discover the finest collection of luxury, sports & electric vehicles</p>
+                    <a href="cars.html" class="btn">Explore Our Fleet</a>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="tesla-model-s.png" alt="Modern Electric Vehicle Tesla Model S">
+                <div class="slide-content">
+                    <h2>Drive the Future</h2>
+                    <p>Premium Electric Vehicles with cutting-edge technology</p>
+                    <a href="cars.html" class="btn">View Electric Cars</a>
+                </div>
+            </div>
+
+            
+            <div class="slide">
+                <img src="porsche-911.png" alt="High performance Porsche 911 sports car">
+                <div class="slide-content">
+                    <h2>Performance Redefined</h2>
+                    <p>Sports cars engineered for pure thrill and speed</p>
+                    <a href="cars.html" class="btn">Discover Sports Cars</a>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="slider-controls" style="position:absolute; bottom:40px; right:40px; z-index:20;">
+            <button class="prev" style="background:rgba(0,0,0,0.6); color:white; border:none; width:50px; height:50px; margin:5px; font-size:24px; border-radius:50%; cursor:pointer;">❮</button>
+            <button class="next" style="background:rgba(0,0,0,0.6); color:white; border:none; width:50px; height:50px; margin:5px; font-size:24px; border-radius:50%; cursor:pointer;">❯</button>
+        </div>
+    </header>
+
+    <section class="welcome">
+        <div class="container">
+            <h2>Welcome to LUXE AUTO</h2>
+            <p style="text-align:center; max-width:800px; margin:0 auto 4rem; font-size:1.2rem;">
+                Nepal's premier destination for luxury, sports, and electric automobiles in Kathmandu.
+            </p>
+            <div class="features">
+                <div class="feature-card">
+                    <img src="image1.jpg" alt="Luxury Cars">
+                    <h3>Luxury Fleet</h3>
+                    <p>Mercedes, BMW, Audi, Porsche</p>
+                </div>
+                <div class="feature-card">
+                    <img src="image3.jpg" alt="Sports Cars">
+                    <h3>High Performance</h3>
+                    <p>Ferrari, Lamborghini, McLaren</p>
+                </div>
+                <div class="feature-card">
+                    <img src="image2.jpg" alt="Electric Vehicles">
+                    <h3>Electric Future</h3>
+                    <p>Tesla, Lucid, BYD</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col"><h3>LUXE AUTO</h3><p>Premium Car Showroom</p></div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="cars.html">Our Cars</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="offers.html">Offers</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Us</h4>
+                    <p>Thapathali, Kathmandu, Nepal</p>
+                    <p>Phone: +977 980-1234567</p>
+                    <p>Email: <a href="mailto:info@luxeauto.com.np">info@luxeauto.com.np</a></p>
+                </div>
+                <div class="footer-col">
+                    <h4>Follow Us</h4>
+                    <a href="https://www.instagram.com" target="_blank">Instagram</a> | 
+                    <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 LUXE AUTO. All Rights Reserved. | <a href="sitemap.html">Sitemap</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
